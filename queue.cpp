@@ -182,6 +182,7 @@ void queueMenu() {
                 break;
             default:
                 cout << "Invalid Selection!" << endl;
+                cout << endl;
                 break;
         }
     }

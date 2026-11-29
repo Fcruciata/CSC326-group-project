@@ -21,22 +21,23 @@ int main() {
         }
 
         switch(choice){
-            case 1:
+            case 1: //array
                 arrayMenu();
                 break;
-            case 2:
+            case 2: //linked list
 
                 break;
-            case 3:
+            case 3: //stack
 
                 break;
-            case 4:
+            case 4: //queue
                 queueMenu();
                 break;
-            case 5:
+            case 5: //exit
                 break;
             default:
                 cout << "Invalid Selection!" << endl;
+                cout << endl;
                 break;
         }
     }
