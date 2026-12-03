@@ -37,7 +37,7 @@ void LinkedList::search(ListNode *head, int target)
     {
         if (head->val == target)
         {
-            std::cout << "Value " << target << " found at index " << index << "." << std::endl;
+            std::cout << "Value " << target << " found at node #" << index + 1 << "." << std::endl;
             return;
         }
 
