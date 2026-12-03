@@ -25,7 +25,7 @@ int main() {
                 arrayMenu();
                 break;
             case 2: //linked list
-
+                LinkedList::menu();
                 break;
             case 3: //stack
 
