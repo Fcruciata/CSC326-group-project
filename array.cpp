@@ -10,7 +10,7 @@ myArray::myArray(){
 }
 
 void myArray::insert(int index, int value){
-    if (index < 0 || index > arr.size()){
+    if (index < 0 || index >= arr.size()){
         cout << "Invalid index" << endl;
         return;
     }
