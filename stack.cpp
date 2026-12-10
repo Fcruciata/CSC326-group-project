@@ -35,7 +35,7 @@ void Stack::pop(std::vector<int> &stack)
 {
     if (stack.empty())
     {
-        std::cout << "Stack underflow. Stack is empty." << std::endl;
+        std::cout << "Stack is already empty." << std::endl;
         return;
     }
 
@@ -49,7 +49,7 @@ void Stack::top(const std::vector<int> &stack)
 {
     if (stack.empty())
     {
-        std::cout << "Stack is empty. No top element." << std::endl;
+        std::cout << "Stack is empty, no top element." << std::endl;
         return;
     }
 
