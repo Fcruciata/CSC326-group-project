@@ -58,11 +58,14 @@ void myArray::display(){
         return;
     }
 
+    cout << "Size: " << arr.size() << endl;
+
     cout << "Index:  ";
     for (int i = 0; i < arr.size(); i++){
         cout << "  " << i << "  ";
     }
     cout << endl;
+    
     cout << "Value:  ";
     for (int i = 0; i < arr.size(); i++){
         cout << "[" << arr[i] << "] ";
