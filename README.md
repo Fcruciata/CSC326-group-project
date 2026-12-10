@@ -140,6 +140,18 @@ g++ main.cpp array.cpp queue.cpp list.cpp stack.cpp validation.cpp -o visualizer
 
 Queue enqueue and dequeue require O(n) time and auxiliary space when including the before-and-after visualization.
 
+## Known Limitations
+
+-   Supports integer values only
+-   No undo functionality
+-   Limited number of data structures
+
+## Future Improvements
+
+-   Support additional data types
+-   Add trees, graphs, and hash tables
+-   Step-by-step animation of operations
+
 ## Course Information
 
 Course: CSC 326 <br>
