@@ -6,9 +6,11 @@
 #include "validation.h"
 using namespace std;
 
-int main() {
+int main()
+{
     int choice = 0;
-    while (choice != 5){
+    while (choice != 5)
+    {
         cout << "1. Array/Vector" << endl;
         cout << "2. Singly Linked List" << endl;
         cout << "3. Stack" << endl;
@@ -16,31 +18,33 @@ int main() {
         cout << "5. Exit" << endl;
 
         cout << "Enter your Choice (1-5): ";
-       if(!validate(choice)){
+        if (!validate(choice))
+        {
             continue;
         }
 
-        switch(choice){
-            case 1: //array
-                arrayMenu();
-                break;
-            case 2: //linked list
-                LinkedList::menu();
-                break;
-            case 3: //stack
-
-                break;
-            case 4: //queue
-                queueMenu();
-                break;
-            case 5: //exit
-                break;
-            default:
-                cout << "Invalid Selection!" << endl;
-                cout << endl;
-                break;
+        switch (choice)
+        {
+        case 1: // array
+            arrayMenu();
+            break;
+        case 2: // linked list
+            LinkedList::menu();
+            break;
+        case 3: // stack
+            Stack::menu();
+            break;
+        case 4: // queue
+            queueMenu();
+            break;
+        case 5: // exit
+            break;
+        default:
+            cout << "Invalid Selection!" << endl;
+            cout << endl;
+            break;
         }
     }
-    
+
     return 0;
 }
