@@ -72,10 +72,10 @@ The program also displays time and space complexity to help users understand the
 |    main.cpp    |  Main Menu and Program Navigation   |
 |   array.cpp    |      Array operations and Menu      |
 |    array.h     |       Array class declaration       |
-|    list.cpp    |                                     |
-|     list.h     |                                     |
-|   stack.cpp    |                                     |
-|    stack.h     |                                     |
+|    list.cpp    |   Linked List operations and Menu   |
+|     list.h     |      Linked List declarations       |
+|   stack.cpp    |      Stack operations and Menu      |
+|    stack.h     |         Stack declarations          |
 |   queue.cpp    |      Queue operations and Menu      |
 |    queue.h     |       Queue class declaration       |
 | validation.cpp | Reuseable input validation function |
